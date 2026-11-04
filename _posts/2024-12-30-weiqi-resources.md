@@ -37,7 +37,6 @@ image:
 
 ## News 
 
-<!-- Removed from the published page per links to check; retained in source in case it returns: 1. <a href="https://gobase.org/" target="_blank" rel="nofollow noopener noreferrer">Go Base</a> - Game Records, News, Study Resources -->
 - <a href="https://www.igomely.com/" target="_blank" rel="nofollow noopener noreferrer">iGoMely</a> - Go news, game records, videos, tournaments, and your rating dashboard.
 - <a href="https://gotoeveryone.k2ss.info" target="_blank" rel="nofollow noopener noreferrer">Go to Everyone</a>
 - <a href="https://www.gochess.cn/" target="_blank" rel="nofollow noopener noreferrer">GoChess: Chinese website for Go news and resources.</a>

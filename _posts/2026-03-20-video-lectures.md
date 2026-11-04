@@ -34,7 +34,6 @@ date: 2026-03-20 00:00:00 +0530
 - <a href="https://youtube.com/@londongocentre" target="_blank" rel="nofollow noopener noreferrer">London Go Centre</a>.
 - <a href="https://www.youtube.com/@jiajiago" target="_blank" rel="nofollow noopener noreferrer">JiaJiaGo</a> — Hei JiaJia 7p.
 - <a href="https://www.youtube.com/@nihonkiingochannelforovers8076" target="_blank" rel="nofollow noopener noreferrer">Nihon Kiin English Channel</a>.
-- <a href="https://explorebaduk.com/ebaduktv" target="_blank" rel="nofollow noopener noreferrer">eBadukTV lectures</a>.
 
 ## Individual teachers, commentary, and series
 
