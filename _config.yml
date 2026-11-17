@@ -25,6 +25,9 @@ description: >-
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
 url: "https://weiqi.soumyak4.in"
 
+webmaster_verifications:
+  yandex: "c89c0dfb6caadf4c"
+
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
