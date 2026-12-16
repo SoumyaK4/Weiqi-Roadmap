@@ -21,9 +21,11 @@ date: 2026-01-20 00:00:00 +0530
 - <a href="https://www.go4go.net/" target="_blank" rel="nofollow noopener noreferrer">Go4Go</a>.
 - <a href="https://kifudepot.net/" target="_blank" rel="nofollow noopener noreferrer">Kifu Depot</a>.
 - <a href="https://homepages.cwi.nl/~aeb/go/games/games/" target="_blank" rel="nofollow noopener noreferrer">Japanese professional game records</a>.
-- <a href="https://igo-kifu.com/" target="_blank" rel="nofollow noopener noreferrer">Igo Kifu</a> — Japanese game database and news.
+-<a href="https://pjreddie.com/projects/jgdb/" target="_blank" rel="nofollow noopener noreferrer">Joe's Go Database</a>.
+- <a href="https://igo-kifu.com/" target="_blank" rel="nofollow noopener noreferrer">Igo Kifu</a> - Japanese game database and news.
 - <a href="https://kifubara.app/" target="_blank" rel="nofollow noopener noreferrer">Kifubara</a>
 - <a href="https://www.igomely.com/catalog" target="_blank" rel="nofollow noopener noreferrer">iGoMely</a>
+- <a href="https://za3k.com/ogs/" target="_blank" rel="nofollow noopener noreferrer">OGS Game Dump</a>
 
 ## Players, rankings, and statistics
 
@@ -33,20 +35,20 @@ date: 2026-01-20 00:00:00 +0530
 
 ## Reference libraries and news
 
-- <a href="https://en.1200igo.com/" target="_blank" rel="nofollow noopener noreferrer">Takumi's free resources</a> — tesuji, tsumego, fuseki, yose, terminology, and proverbs.
+- <a href="https://en.1200igo.com/" target="_blank" rel="nofollow noopener noreferrer">Takumi's free resources</a> - tesuji, tsumego, fuseki, yose, terminology, and proverbs.
 - <a href="https://tesuji.uk/index1.php" target="_blank" rel="nofollow noopener noreferrer">Tesuji</a>.
 - <a href="https://letsplaygo.com/" target="_blank" rel="nofollow noopener noreferrer">Let's Play Go</a>.
 - <a href="https://gotoeveryone.k2ss.info" target="_blank" rel="nofollow noopener noreferrer">Go to Everyone</a>.
-- <a href="https://www.gochess.cn/" target="_blank" rel="nofollow noopener noreferrer">GoChess</a> — Chinese Go news and resources.
-- <a href="https://goworld-online.com/GOWContents.htm" target="_blank" rel="nofollow noopener noreferrer">Go World Online</a> — educational articles.
-- <a href="https://baduktube.soumyak4.in/" target="_blank">BadukTube</a> — Go video lectures.
+- <a href="https://www.gochess.cn/" target="_blank" rel="nofollow noopener noreferrer">GoChess</a> - Chinese Go news and resources.
+- <a href="https://goworld-online.com/GOWContents.htm" target="_blank" rel="nofollow noopener noreferrer">Go World Online</a> - educational articles.
+- <a href="https://baduktube.soumyak4.in/" target="_blank">BadukTube</a> - Go video lectures.
 
 ## Additional databases and reference sites
 
 - <a href="https://go-kifu.com/" target="_blank" rel="nofollow noopener noreferrer">Go Kifu</a>.
 - <a href="https://kifuoku.com/" target="_blank" rel="nofollow noopener noreferrer">Kifuoku</a>.
-- <a href="https://www.kifumaster.org/" target="_blank" rel="nofollow noopener noreferrer">Kifu Master</a> — browse and replay more than 170,000 professional games.
-- <a href="https://www.1919weiqi.com/" target="_blank" rel="nofollow noopener noreferrer">1919 Weiqi</a> — professional and historical records with AI analysis.
+- <a href="https://www.kifumaster.org/" target="_blank" rel="nofollow noopener noreferrer">Kifu Master</a> - browse and replay more than 170,000 professional games.
+- <a href="https://www.1919weiqi.com/" target="_blank" rel="nofollow noopener noreferrer">1919 Weiqi</a> - professional and historical records with AI analysis.
 - <a href="https://kpmc.go.art.pl/en/" target="_blank" rel="nofollow noopener noreferrer">Korea Prime Minister Cup archive</a>.
 - <a href="https://wagc.go.art.pl/en" target="_blank" rel="nofollow noopener noreferrer">World Amateur Go Championships archive</a>.
 - <a href="https://joseki.cat/" target="_blank" rel="nofollow noopener noreferrer">Joseki Cat</a>.
@@ -55,6 +57,6 @@ date: 2026-01-20 00:00:00 +0530
 
 ## Also useful as study tools
 
-- <a href="https://online-go.com/joseki" target="_blank" rel="nofollow noopener noreferrer">OGS Joseki</a> — an opening reference and interactive study tool.
-- <a href="https://josedog.com/" target="_blank" rel="nofollow noopener noreferrer">JoseDog</a> — joseki study; also listed under Tools.
-- <a href="https://gogodonline.co.uk/" target="_blank" rel="nofollow noopener noreferrer">Games of Go on Disk</a> — paid game-record collection; also listed under Paid resources.
+- <a href="https://online-go.com/joseki" target="_blank" rel="nofollow noopener noreferrer">OGS Joseki</a> - an opening reference and interactive study tool.
+- <a href="https://josedog.com/" target="_blank" rel="nofollow noopener noreferrer">JoseDog</a> - joseki study; also listed under Tools.
+- <a href="https://gogodonline.co.uk/" target="_blank" rel="nofollow noopener noreferrer">Games of Go on Disk</a> - paid game-record collection; also listed under Paid resources.

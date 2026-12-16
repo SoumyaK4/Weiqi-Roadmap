@@ -71,7 +71,7 @@ Every move exists simultaneously on multiple time scales:
 - structural (whole-board balance).
 
 **What’s new**
-Educational psychology now emphasizes *temporal flexibility*—the ability to shift between short-term and long-term reasoning without confusion.
+Educational psychology now emphasizes *temporal flexibility*-the ability to shift between short-term and long-term reasoning without confusion.
 
 Go forces this skill constantly.
 
@@ -170,7 +170,7 @@ You start asking “What does this cost elsewhere?”
 
 ---
 
-## 8. AI Didn’t Kill Go — It Clarified It
+## 8. AI Didn’t Kill Go - It Clarified It
 
 **Post-AI reality**
 AI revealed that:

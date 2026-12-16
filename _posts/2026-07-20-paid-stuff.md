@@ -10,19 +10,19 @@ date: 2026-07-20 00:00:00 +0530
 
 ## Apps and software
 
-- <a href="https://www.smartgo.com/" target="_blank" rel="nofollow noopener noreferrer">SmartGo One</a> — for Apple platforms only.
-- <a href="https://play.google.com/store/apps/details?id=cn.ezandroid.aq.pro" target="_blank" rel="nofollow noopener noreferrer">AhQ Go Pro</a> — Android AI analysis with photo recognition and game reports.
-- <a href="https://play.google.com/store/apps/details?id=cn.ezandroid.aq.go.recorder" target="_blank" rel="nofollow noopener noreferrer">AhQ Go Recorder</a> — play against AI on a real board with Android.
+- <a href="https://www.smartgo.com/" target="_blank" rel="nofollow noopener noreferrer">SmartGo One</a> - for Apple platforms only.
+- <a href="https://play.google.com/store/apps/details?id=cn.ezandroid.aq.pro" target="_blank" rel="nofollow noopener noreferrer">AhQ Go Pro</a> - Android AI analysis with photo recognition and game reports.
+- <a href="https://play.google.com/store/apps/details?id=cn.ezandroid.aq.go.recorder" target="_blank" rel="nofollow noopener noreferrer">AhQ Go Recorder</a> - play against AI on a real board with Android.
 - <a href="https://zxnashx.itch.io/beginner-go-game" target="_blank" rel="nofollow noopener noreferrer">Companion Baduk</a>.
 - <a href="https://gogodonline.co.uk/" target="_blank" rel="nofollow noopener noreferrer">Games of Go on Disk</a>.
 
 ## Schools, courses, and teachers
 
-- <a href="https://awesomebaduk.com/" target="_blank" rel="nofollow noopener noreferrer">Awesome Baduk</a> — professional online school and course platform.
-- <a href="https://gomagic.org/" target="_blank" rel="nofollow noopener noreferrer">Go Magic</a> — freemium course platform. Use code **COLCATAGC** for 50% off membership or courses.
+- <a href="https://awesomebaduk.com/" target="_blank" rel="nofollow noopener noreferrer">Awesome Baduk</a> - professional online school and course platform.
+- <a href="https://gomagic.org/" target="_blank" rel="nofollow noopener noreferrer">Go Magic</a> - freemium course platform. Use code **COLCATAGC** for 50% off membership or courses.
 - <a href="https://yunguseng.com/" target="_blank" rel="nofollow noopener noreferrer">Yunguseng Dojang</a>.
-- <a href="https://www.heijiajia.com.tw/en-US" target="_blank" rel="nofollow noopener noreferrer">HJJ Go</a> — Hei JiaJia 7p's school, with free guided-learning material.
-- <a href="https://polgote.com/" target="_blank" rel="nofollow noopener noreferrer">Polgote</a> — find a teacher online.
+- <a href="https://www.heijiajia.com.tw/en-US" target="_blank" rel="nofollow noopener noreferrer">HJJ Go</a> - Hei JiaJia 7p's school, with free guided-learning material.
+- <a href="https://polgote.com/" target="_blank" rel="nofollow noopener noreferrer">Polgote</a> - find a teacher online.
 - <a href="https://shawnsgogroup.com/" target="_blank" rel="nofollow noopener noreferrer">Clossius' online school</a>.
 - <a href="https://www.benkyoleague.com/" target="_blank" rel="nofollow noopener noreferrer">BenKyo's online school</a>.
 - <a href="https://www.patreon.com/dwyrin" target="_blank" rel="nofollow noopener noreferrer">Dwyrin's online school</a>.

@@ -16,7 +16,7 @@ image:
 ## Where to Play [(See More)](/posts/where-to-play/)
 
 - <a href="https://online-go.com/" target="_blank" rel="nofollow noopener noreferrer">OGS</a> - Best place to play online.
-- <a href="https://puyogo.app/en/" target="_blank" rel="nofollow noopener noreferrer">Squishy Go</a> - Cute place to play go against bots. recommended for beginners and kids.
+- <a href="https://punigo.app/en/" target="_blank" rel="nofollow noopener noreferrer">Squishy Go</a> - Cute place to play go against bots. recommended for beginners and kids.
 - <a href="https://www.foxwq.com/" target="_blank" rel="nofollow noopener noreferrer">Fox Weiqi</a> - has partly translated english client for windows, Android app isn't in English. Below are alternatives:
    - WeiqiHub - <a href="https://walruswq.com/WeiqiHub" target="_blank" rel="nofollow noopener noreferrer">3rd Party Mac/Windows/Linux & iOS/Android</a> clients for Fox, Tygem & OGS.
    - miniFox - <a href="https://walruswq.com/minifox" target="_blank" rel="nofollow noopener noreferrer">3rd Windows/Mac/Linux</a> Clients for Fox.
@@ -37,11 +37,11 @@ image:
 
 ## News 
 
+- <a href="https://baduk.news" target="_blank" rel="nofollow noopener noreferrer">Baduk NEWS</a>
 - <a href="https://www.igomely.com/" target="_blank" rel="nofollow noopener noreferrer">iGoMely</a> - Go news, game records, videos, tournaments, and your rating dashboard.
 - <a href="https://gotoeveryone.k2ss.info" target="_blank" rel="nofollow noopener noreferrer">Go to Everyone</a>
 - <a href="https://www.gochess.cn/" target="_blank" rel="nofollow noopener noreferrer">GoChess: Chinese website for Go news and resources.</a>
-- <a href="https://goworld-online.com/GOWContents.htm" target="_blank" rel="nofollow noopener noreferrer">Go World Online: Educational Articles</a>
-<!-- Removed from the published page per links to check; retained in source in case it returns: 6. <a href="https://godb.shogidb2.com/en/" target="_blank" rel="nofollow noopener noreferrer">Go DB</a> -->
+<!-- <a href="https://godb.shogidb2.com/en/" target="_blank" rel="nofollow noopener noreferrer">Go DB</a> -->
 - <a href="https://goratings.org/" target="_blank" rel="nofollow noopener noreferrer">Go Ratings</a>
 - <a href="https://db.u-go.net/" target="_blank" rel="nofollow noopener noreferrer">Go Players DataBase</a>
 - <a href="https://cyberoro.com/" target="_blank" rel="nofollow noopener noreferrer">Cyberoro </a>- Korean Go News & Kifu
@@ -115,6 +115,7 @@ image:
 - <a href="https://www.facebook.com/kat.artichoke" target="_blank" rel="nofollow noopener noreferrer">Kat Artichoke</a>
 - <a href="https://www.facebook.com/OferZivonyFaces" target="_blank" rel="nofollow noopener noreferrer">Ofer Zivony</a>
 - <a href="https://www.instagram.com/sho_ishinoshita/" target="_blank" rel="nofollow noopener noreferrer">Sho Ishinoshita</a>
+- <a href="https://www.u-go.net/links/art-photos/" target="_blank" rel="nofollow noopener noreferrer">U-Gen Art/Photos</a>
 
 ## Books [(See More)](/posts/books/)
 
@@ -123,8 +124,9 @@ image:
 - <a href="https://9x9go.github.io/superhuman/icover.html" target="_blank" rel="nofollow noopener noreferrer">The Art of 9 x 9 Go, Superhuman Edition</a>
 - <a href="https://gotimes.substack.com/" target="_blank" rel="nofollow noopener noreferrer">Online Magazine</a>
 - <a href="https://dfan.org/blog/posts/" target="_blank" rel="nofollow noopener noreferrer">dfan's Go Blog/Guide</a>
-- <a href="https://www.kango9school.com/" target="_blank" rel="nofollow noopener noreferrer">25 Essential Positions Part 1 & 2</a> by - <a href="https://www.kango9school.com/" target="_blank" rel="nofollow noopener noreferrer">George Gigoi 7D</a>
 - <a href="https://pubhtml5.com/urwkg/dzzr/" target="_blank" rel="nofollow noopener noreferrer">3 Fundamentals and 5 Rules - The Game of Go Through the Eyes of a Bot</a>
+- <a href="https://australiango.asn.au/aga-books/" target="_blank" rel="nofollow noopener noreferrer">Free Go PDFs</a>
+- <a href="https://goworld-online.com/GOWContents.htm" target="_blank" rel="nofollow noopener noreferrer">Go World Online: Educational Articles</a>
 
 ## Paid(& Freemium) Stuff [(See More)](/posts/paid-stuff/)
 

@@ -38,14 +38,14 @@ Go’s name varies across cultures, mainly:
 
 Go is about territory. Players use strategies like capture, isolation, and control to dominate the board. While abstract at heart, the game has been interpreted as a metaphor for war, frontier settlement, market domination, and even prophecy.
 
-> "The number of legal board positions in Go is estimated at **2.1×10^170**" — far greater than the number of atoms in the observable universe.
+> "The number of legal board positions in Go is estimated at **2.1×10^170**" - far greater than the number of atoms in the observable universe.
 {: .prompt-info}
 
 ## Why Play Go?
 
 ---
 
-Go isn’t just a game — it’s a mental workout. Playing Go improves memory, focus, problem-solving, emotional resilience, and cognitive flexibility. It’s a timeless tool for sharpening the mind.
+Go isn’t just a game - it’s a mental workout. Playing Go improves memory, focus, problem-solving, emotional resilience, and cognitive flexibility. It’s a timeless tool for sharpening the mind.
 
 You can check this [dedicated post](/posts/Benefits-of-Go) explaining why you should play go
 
