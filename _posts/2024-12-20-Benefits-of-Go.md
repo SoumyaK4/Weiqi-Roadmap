@@ -1,5 +1,5 @@
 ---
-title: Benefits of Playing Go 2026
+title: Benefits of Playing Go in 2027
 description: Reasons outside the game for which one should learn and play the game of go
 categories: [Introduction, Benefits]
 tags: [what is go, why play go, learn to play go, benefits of playing go]
@@ -23,7 +23,7 @@ Go operates with:
 
 This makes it closer to *real systems* than most games.
 
-**2026 insight**  
+**2027 insight**  
 Modern complexity science increasingly studies systems where:
 - simple rules generate emergent behavior,
 - global order arises from local interactions.
