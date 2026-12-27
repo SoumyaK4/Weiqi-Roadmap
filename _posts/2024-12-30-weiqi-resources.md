@@ -127,6 +127,9 @@ image:
 - <a href="https://pubhtml5.com/urwkg/dzzr/" target="_blank" rel="nofollow noopener noreferrer">3 Fundamentals and 5 Rules - The Game of Go Through the Eyes of a Bot</a>
 - <a href="https://australiango.asn.au/aga-books/" target="_blank" rel="nofollow noopener noreferrer">Free Go PDFs</a>
 - <a href="https://goworld-online.com/GOWContents.htm" target="_blank" rel="nofollow noopener noreferrer">Go World Online: Educational Articles</a>
+- <a href="https://tchan001.wordpress.com/" target="_blank" rel="nofollow noopener noreferrer">Tchan001's Blog</a>
+- <a href="https://www.bengozen.com/" target="_blank" rel="nofollow noopener noreferrer">BenGoZen Blog</a>
+- <a href="https://terrischurter.blogspot.com/" target="_blank" rel="nofollow noopener noreferrer">Terri's Blog</a>
 
 ## Paid(& Freemium) Stuff [(See More)](/posts/paid-stuff/)
 
