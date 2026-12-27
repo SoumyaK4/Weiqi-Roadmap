@@ -1,6 +1,6 @@
 ---
 title: Why All the Buzz About Go?
-description: Discover the timeless appeal of the Surrounding Game, also known as Go (Igo/Baduk/Weiqi) in 2025.
+description: Discover the timeless appeal of the Surrounding Game, also known as Go (Igo/Baduk/Weiqi) in 2027.
 categories: [Introduction, What is Go]
 tags: [what is go, learn go game, learn to play go, chess, go game tutorial, learn go]
 pin: true
