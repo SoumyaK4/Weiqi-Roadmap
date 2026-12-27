@@ -27,6 +27,7 @@ image:
 - <a href="https://github.com/SoumyaK4/WeiqiHub/releases/" target="_blank" rel="nofollow noopener noreferrer">SWHub</a> - Simple online server for regular Go and variants.
 - <a href="https://sputnik-go.com/" target="_blank" rel="nofollow noopener noreferrer">Sputnik Go</a>
 - <a href="https://stone.gs/" target="_blank">Stone Go Server</a>
+- <a href="https://komiarena.app/" target="_blank">Komi Arena</a>
 
 ## DataBases [(See More)](/posts/databases/)
 
@@ -48,6 +49,7 @@ image:
 - <a href="https://goratings.org/" target="_blank" rel="nofollow noopener noreferrer">Go Ratings</a>
 - <a href="https://db.u-go.net/" target="_blank" rel="nofollow noopener noreferrer">Go Players DataBase</a>
 - <a href="https://cyberoro.com/" target="_blank" rel="nofollow noopener noreferrer">Cyberoro </a>- Korean Go News & Kifu
+- <a href="https://www.dailygoban.com/" target="_blank" rel="nofollow noopener noreferrer">Daily Goban</a>
 
 ## Tools [(See More)](/posts/tools/)
 
