@@ -25,6 +25,8 @@ image:
 - <a href="https://www.playgo.gg/?ref=user-1x5ij25" target="_blank">PlayGo.GG</a> - a new server.
 - <a href="https://baduk.club/map/" target="_blank" rel="nofollow noopener noreferrer">Baduk.Club</a> - Find Players/Places for offline games.
 - <a href="https://github.com/SoumyaK4/WeiqiHub/releases/" target="_blank" rel="nofollow noopener noreferrer">SWHub</a> - Simple online server for regular Go and variants.
+- <a href="https://sputnik-go.com/" target="_blank" rel="nofollow noopener noreferrer">Sputnik Go</a>
+- <a href="https://stone.gs/" target="_blank">Stone Go Server</a>
 
 ## DataBases [(See More)](/posts/databases/)
 
@@ -34,6 +36,7 @@ image:
 - <a href="https://goratings.org/" target="_blank" rel="nofollow noopener noreferrer">Go Ratings</a>
 - <a href="https://baduktube.soumyak4.in/" target="_blank">BadukTube</a> - Youtube but only for Go Game Lectures
 - <a href="https://github.com/SoumyaK4/WeiqiHub/releases/" target="_blank">SWHub</a> - Pattern search, game records, and Joseki study database.
+- <a href="https://kifumaster.org/" target="_blank">KifuMaster</a>
 
 ## News 
 
@@ -65,6 +68,7 @@ image:
 - <a href="https://blacktoplay.com" target="_blank" rel="nofollow noopener noreferrer">Black to Play</a>
 - <a href="https://tsumegod.soumyak4.in/" target="_blank">TsumeGod</a> - Telegram Tsumego Bot
 - <a href="https://www.19x19.com/engine/index/" target="_blank" rel="nofollow noopener noreferrer">Golaxy</a> - Love the Whole Board Tsumegos in Subject. <a href="https://play.google.com/store/apps/details?id=com.golaxy.mobile&hl=en_IN" target="_blank" rel="nofollow noopener noreferrer">Golaxy Android App</a>
+- <a href="https://boris-volkov.github.io/pass_alive/" target="_blank">Pass-alive shapes</a>
 
 ## Online Communities
 
@@ -130,6 +134,7 @@ image:
 - <a href="https://tchan001.wordpress.com/" target="_blank" rel="nofollow noopener noreferrer">Tchan001's Blog</a>
 - <a href="https://www.bengozen.com/" target="_blank" rel="nofollow noopener noreferrer">BenGoZen Blog</a>
 - <a href="https://terrischurter.blogspot.com/" target="_blank" rel="nofollow noopener noreferrer">Terri's Blog</a>
+- <a href="http://go.arkian.net/ImproveFastIndex.html" target="_blank" rel="nofollow noopener noreferrer">Improve Fast In Go</a>
 
 ## Paid(& Freemium) Stuff [(See More)](/posts/paid-stuff/)
 
