@@ -1,5 +1,5 @@
 ---
-title: How to Use the Weiqi Roadmap?
+title: How to Use the Weiqi Roadmap in 2027
 description: A comprehensive guide to navigating this website and mastering the game of Go.
 categories: [Introduction, How to Use the Roadmap]
 tags: [baduk roadmap, weiqi roadmap, learn to play go, go game tutorial, learn go, go game guide]
