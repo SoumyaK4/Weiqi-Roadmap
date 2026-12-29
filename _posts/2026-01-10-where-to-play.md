@@ -13,19 +13,20 @@ date: 2026-01-10 00:00:00 +0530
 - <a href="https://online-go.com/" target="_blank" rel="nofollow noopener noreferrer">OGS</a> - best place to play online.
   - <a href="https://kirogo.app/" target="_blank" rel="nofollow noopener noreferrer">KiroGo</a> - A beautiful client for OGS.
 - <a href="https://www.foxwq.com/" target="_blank" rel="nofollow noopener noreferrer">Fox Weiqi</a> - partly translated Windows client; Android app is in Chinese.
-- MiniFox - <a href="https://walruswq.com/minifox" target="_blank" rel="nofollow noopener noreferrer">third-party clients for macOS, Windows, and Linux</a> for Fox.
-- WeiqiHub - <a href="https://walruswq.com/WeiqiHub" target="_blank" rel="nofollow noopener noreferrer">third-party clients for macOS, Windows, Linux, iOS, and Android</a> for Fox and Tygem.
+- SWHub - <a href="https://github.com/SoumyaK4/SWHub" target="_blank" rel="nofollow noopener noreferrer">3rd Party Mac/Windows/Linux/Android</a> clients for Fox, Tygem, KGS, IGS/Pandanet, OGS & Variant Server.
 - Pandanet/IGS - <a href="https://pandanet-igs.com/communities/pandanet" target="_blank" rel="nofollow noopener noreferrer">Windows, macOS, Linux, and Android</a>; the original online Go server.
 - Tygem - <a href="https://tygem.com/" target="_blank" rel="nofollow noopener noreferrer">TygemBaduk</a>.
 - YikeWQ - <a href="https://yikewq.web.app/" target="_blank" rel="nofollow noopener noreferrer">English</a> and <a href="https://home.yikeweiqi.com/" target="_blank" rel="nofollow noopener noreferrer">Chinese</a>.
 - <a href="https://questgames.net/go13" target="_blank" rel="nofollow noopener noreferrer">GoQuest</a> - <a href="https://play.google.com/store/apps/details?id=fm.wars.goquest&hl=en" target="_blank" rel="nofollow noopener noreferrer">Android</a> and <a href="https://apps.apple.com/us/app/goquest/id834841918?ls=1" target="_blank" rel="nofollow noopener noreferrer">iOS</a>.
 - <a href="https://play.google.com/store/apps/details?id=com.mastergames.bestgoglobal&hl=en_IN" target="_blank" rel="nofollow noopener noreferrer">The World GO</a> - Android.
-- Baduk Pop - <a href="https://badukpop.com" target="_blank" rel="nofollow noopener noreferrer">web, Android, and iOS</a>.
 - <a href="https://baduk.netmarble.net/" target="_blank" rel="nofollow noopener noreferrer">Netmarble Baduk</a>.
 - <a href="https://libaduk.com/" target="_blank" rel="nofollow noopener noreferrer">Libaduk</a> - a Lichess-like Go server.
 - <a href="https://tactile-go.com/" target="_blank" rel="nofollow noopener noreferrer">Tactile Go</a> - a Go server designed for tactile play.
 - <a href="http://toyo-igo.com/" target="_blank" rel="nofollow noopener noreferrer">Toyo Igo</a> - Tygem on the web.
-- <a href="https://github.com/SoumyaK4/WeiqiHub/releases/" target="_blank" rel="nofollow noopener noreferrer">SWHub</a> - Simple online server for regular and variant Go.
+- <a href="https://sputnik-go.com/" target="_blank" rel="nofollow noopener noreferrer">Sputnik Go</a>
+- <a href="https://stone.gs/" target="_blank">Stone Go Server</a>
+- <a href="https://komiarena.app/" target="_blank">Komi Arena</a>
+- <a href="https://lgs.taiwango.net/" target="_blank">Legend Go Server</a>
 
 ## Play against bots and casual games
 
@@ -46,7 +47,7 @@ date: 2026-01-10 00:00:00 +0530
 - <a href="https://dipgo.net/about" target="_blank" rel="nofollow noopener noreferrer">Diplomatic Go</a>.
 - <a href="https://holz231.github.io/go-unlimited/" target="_blank" rel="nofollow noopener noreferrer">Toroidal Go</a>.
 - <a href="https://tasuki.github.io/archive/archive/continugo.tasuki.org/index.html" target="_blank" rel="nofollow noopener noreferrer">ContinuGo</a> - Go without the usual grid of intersections.
-- <a href="https://github.com/SoumyaK4/WeiqiHub/releases/" target="_blank" rel="nofollow noopener noreferrer">SWHub</a> - also supports Go variants.
+- <a href="https://github.com/SoumyaK4/SWHub" target="_blank" rel="nofollow noopener noreferrer">SWHub</a> - also supports Go variants.
 - <a href="https://voronoigo.com/" target="_blank" rel="nofollow noopener noreferrer">Voronoi Go</a>
 - <a href="https://bluemove.cc/#/about" target="_blank" rel="nofollow noopener noreferrer">Blue Move</a>.
 

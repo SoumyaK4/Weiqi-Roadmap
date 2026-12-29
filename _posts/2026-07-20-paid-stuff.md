@@ -23,6 +23,8 @@ date: 2026-07-20 00:00:00 +0530
 - <a href="https://yunguseng.com/" target="_blank" rel="nofollow noopener noreferrer">Yunguseng Dojang</a>.
 - <a href="https://www.heijiajia.com.tw/en-US" target="_blank" rel="nofollow noopener noreferrer">HJJ Go</a> - Hei JiaJia 7p's school, with free guided-learning material.
 - <a href="https://polgote.com/" target="_blank" rel="nofollow noopener noreferrer">Polgote</a> - find a teacher online.
+- <a href="https://baduk.club/teacher" target="_blank" rel="nofollow noopener noreferrer">Baduk Club's</a> Teachers directory.
+- <a href="https://badukteacher.com/" target="_blank" rel="nofollow noopener noreferrer">Baduk Teacher</a> - find an asian teacher online.
 - <a href="https://shawnsgogroup.com/" target="_blank" rel="nofollow noopener noreferrer">Clossius' online school</a>.
 - <a href="https://www.benkyoleague.com/" target="_blank" rel="nofollow noopener noreferrer">BenKyo's online school</a>.
 - <a href="https://www.patreon.com/dwyrin" target="_blank" rel="nofollow noopener noreferrer">Dwyrin's online school</a>.

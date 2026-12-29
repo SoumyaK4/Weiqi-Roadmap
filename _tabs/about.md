@@ -16,7 +16,7 @@ order: 3
 > So this roadmap was originally a simple PKM notebook where I kept track of the resources, tasks and timeline.
 {: .prompt-info}
 
-> This is part one of my [Let's Go!!!!](https://soumyak4.in/project/Lets-Go/) Project
+> This is part of my [Let's Go!!!!](https://soumyak4.in/project/Lets-Go/) Projects
 > 
 > Check the [Let's Go!!!!](https://soumyak4.in/project/Lets-Go/) page for changelogs and related projects.
 {: .prompt-tip}
@@ -28,5 +28,5 @@ order: 3
 For Acknowledements [Click Here](/acknowledgement)
 
 > This roadmap mostly reflects my personal perspective and experience. 
-> If you have suggestions, spot any broken links, or want [credits](/acknowledgement) for anything on this website, feel free to <a href='https://t.me/SoumyaK4/' target="_blank">reach out to me.</a>
+> If you have suggestions, spot any broken links, or want [credits](/acknowledgement) for anything on this website, feel free to <a href='https://discord.gg/ptjzTWU9SP' target="_blank">reach out to me.</a>
 {: .prompt-danger}

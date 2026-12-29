@@ -14,7 +14,7 @@ date: 2026-01-20 00:00:00 +0530
 - <a href="https://www.josekipedia.com/" target="_blank" rel="nofollow noopener noreferrer">Josekipedia</a>.
 - <a href="https://ps.waltheri.net/" target="_blank" rel="nofollow noopener noreferrer">Waltheri Pattern Search</a>.
 - <a href="https://fuseki.info/" target="_blank" rel="nofollow noopener noreferrer">Fuseki Study/Analysis</a>, including databases for <a href="https://tygem.fuseki.info/" target="_blank" rel="nofollow noopener noreferrer">Tygem</a> and <a href="https://kgs.fuseki.info/" target="_blank" rel="nofollow noopener noreferrer">KGS</a>.
-- <a href="https://github.com/SoumyaK4/WeiqiHub/releases/" target="_blank" rel="nofollow noopener noreferrer">SWHub</a> - Pattern search, and Joseki study database.
+- <a href="https://github.com/SoumyaK4/SWHub" target="_blank" rel="nofollow noopener noreferrer">SWHub</a> - Pattern search, and Joseki study database.
 
 ## Game records and kifu archives
 

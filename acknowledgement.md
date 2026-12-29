@@ -10,7 +10,7 @@ permalink: /acknowledgement/
 ## Direct Supporters
 <hr>
 
-1. <a href="https://aigp.org.in/" target="_blank">Association of Indian Go Players</a> - Wouldn't have resumed playing and would've never played on 19x19 without you guys encouraging me back in 2020.
+1. <a href="https://aigp.org.in/" target="_blank">Association of Indian Go Players</a> - Wouldn't have resumed playing and would've never played on 19x19 without you guys encouraging me back in 2021.
 2. <a href="https://instagram.com/amartyaagrawal" target="_blank" rel="nofollow noopener noreferrer">Amartya</a> (OGS - HungryBradbury)- Thanks for the financial support, and also for the proofreading with the current roadmap.
 3. <a href="https://online-go.com/player/1306737/" target="_blank" rel="nofollow noopener noreferrer">Chinky</a> - Thanks for the UI ideas.
 4. <a href="https://gomagic.org/go-lessons/" target="_blank">Vadim Efimenko</a> - From the Go Magic team. Thank you for your tips/suggessions in version 3.0.7 of the roadmap.
@@ -51,4 +51,3 @@ permalink: /acknowledgement/
 4. <a href="https://yunguseng.com/" target="_blank" rel="nofollow noopener noreferrer">Yunguseng Dojang</a> - Online Go School of My Favourite Teacher In-Seong Hwang(8d)
 5. <a href="https://awesomebaduk.com/" target="_blank" rel="nofollow noopener noreferrer">Awesome Baduk</a> - Online School of Young Sun Yoon(8p) & Yeon Woo Cho(3p)
 6. <a href="https://baduk.club" target="_blank" rel="nofollow noopener noreferrer">Baduk.Club</a> - A Platform to find Nearby Players/Clubs
-7. <a href="https://leago.gg/" target="_blank" rel="nofollow noopener noreferrer">Leago.GG</a> - Tournament Platform

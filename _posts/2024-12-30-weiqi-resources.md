@@ -1,6 +1,6 @@
 ---
-title: Weiqi / Baduk Online Resources 2026
-description: A list of free online resources for the Game of Go / Baduk / Weiqi
+title: Weiqi / Baduk Online Resources 2027
+description: A list of good online resources for the Game of Go / Baduk / Weiqi
 pin: true
 categories: [The Online Resources]
 tags: [resources, software, server, community, lectures, ai, tools, art, schools]
@@ -17,17 +17,12 @@ image:
 
 - <a href="https://online-go.com/" target="_blank" rel="nofollow noopener noreferrer">OGS</a> - Best place to play online.
 - <a href="https://punigo.app/en/" target="_blank" rel="nofollow noopener noreferrer">Squishy Go</a> - Cute place to play go against bots. recommended for beginners and kids.
-- <a href="https://www.foxwq.com/" target="_blank" rel="nofollow noopener noreferrer">Fox Weiqi</a> - has partly translated english client for windows, Android app isn't in English. Below are alternatives:
-   - WeiqiHub - <a href="https://walruswq.com/WeiqiHub" target="_blank" rel="nofollow noopener noreferrer">3rd Party Mac/Windows/Linux & iOS/Android</a> clients for Fox, Tygem & OGS.
-   - miniFox - <a href="https://walruswq.com/minifox" target="_blank" rel="nofollow noopener noreferrer">3rd Windows/Mac/Linux</a> Clients for Fox.
+- <a href="https://www.foxwq.com/" target="_blank" rel="nofollow noopener noreferrer">Fox Weiqi</a> - has partly translated english client for windows, Android app isn't in English.
 - Pandanet/IGS - <a href="https://pandanet-igs.com/communities/pandanet" target="_blank" rel="nofollow noopener noreferrer">Windows/Mac/Linux/Android</a>
 - <a href="https://questgames.net/go13" target="_blank" rel="nofollow noopener noreferrer">Goquest Web</a>, <a href="https://play.google.com/store/apps/details?id=fm.wars.goquest&hl=en" target="_blank" rel="nofollow noopener noreferrer">Android</a> & <a href="https://apps.apple.com/us/app/goquest/id834841918?ls=1" target="_blank" rel="nofollow noopener noreferrer">iOS</a>
+- SWHub - <a href="https://github.com/SoumyaK4/SWHub" target="_blank" rel="nofollow noopener noreferrer">3rd Party Mac/Windows/Linux/Android</a> clients for Fox, Tygem, KGS, IGS/Pandanet, OGS & Variant Server.
 - <a href="https://www.playgo.gg/?ref=user-1x5ij25" target="_blank">PlayGo.GG</a> - a new server.
 - <a href="https://baduk.club/map/" target="_blank" rel="nofollow noopener noreferrer">Baduk.Club</a> - Find Players/Places for offline games.
-- <a href="https://github.com/SoumyaK4/WeiqiHub/releases/" target="_blank" rel="nofollow noopener noreferrer">SWHub</a> - Simple online server for regular Go and variants.
-- <a href="https://sputnik-go.com/" target="_blank" rel="nofollow noopener noreferrer">Sputnik Go</a>
-- <a href="https://stone.gs/" target="_blank">Stone Go Server</a>
-- <a href="https://komiarena.app/" target="_blank">Komi Arena</a>
 
 ## DataBases [(See More)](/posts/databases/)
 
@@ -36,8 +31,9 @@ image:
 - <a href="https://www.go4go.net/" target="_blank" rel="nofollow noopener noreferrer">Go4Go</a> - Game Records
 - <a href="https://goratings.org/" target="_blank" rel="nofollow noopener noreferrer">Go Ratings</a>
 - <a href="https://baduktube.soumyak4.in/" target="_blank">BadukTube</a> - Youtube but only for Go Game Lectures
-- <a href="https://github.com/SoumyaK4/WeiqiHub/releases/" target="_blank">SWHub</a> - Pattern search, game records, and Joseki study database.
+- <a href="https://github.com/SoumyaK4/SWHub" target="_blank">SWHub</a> - Pattern search, pro game records, videos and Joseki study database.
 - <a href="https://kifumaster.org/" target="_blank">KifuMaster</a>
+- <a href="https://kifubara.app/" target="_blank" rel="nofollow noopener noreferrer">Kifubara</a>
 
 ## News 
 
@@ -55,22 +51,19 @@ image:
 
 - <a href="https://online-go.com/" target="_blank" rel="nofollow noopener noreferrer">OGS Tools Section</a> - A bunch of tools inside OGS
 - <a href="https://sabaki.yichuanshen.de/" target="_blank" rel="nofollow noopener noreferrer">Sabaki</a> – A SGF Editor 
-- <a href="https://kayago.app/" target="_blank" rel="nofollow noopener noreferrer">KayaGo</a> - Successor of Sabaki
+- <a href="https://kayago.app/" target="_blank" rel="nofollow noopener noreferrer">KayaGo</a>
 - <a href="https://golab.gg/" target="_blank" rel="nofollow noopener noreferrer">Online Board with shared controls</a>
 - <a href="https://github.com/SoumyaK4/OGS-Tampermonkey" target="_blank">Userscript to personalise OGS Board pages</a>
 - <a href="https://gist.github.com/SoumyaK4/527634f02694d3de9e73123f9c611726">Interactive Board and Modern UI/UX for Sensei's Library</a>.
+- <a href="https://github.com/SoumyaK4/SWHub" target="_blank" rel="nofollow noopener noreferrer">SWHub</a> - Katago analysis, sgf tools & video/photo to sgf tool.
 
 ## Tsumegos [(See More)](/posts/puzzles/)
 
 - <a href="https://gomagic.org/go-problems/" target="_blank" rel="nofollow noopener noreferrer">GoMagic Skill Tree</a>
-- <a href="https://github.com/SoumyaK4/WeiqiHub/releases/" target="_blank" rel="nofollow noopener noreferrer">SWHub</a> - Offline tsumego, topic-based practice collections, and tsumego battles.
+- <a href="https://github.com/SoumyaK4/SWHub" target="_blank" rel="nofollow noopener noreferrer">SWHub</a> - Offline tsumego, topic-based practice collections, and tsumego battles.
 - <a href="https://tsumegodragon.com/membership?code=SK4" target="_blank" rel="nofollow noopener noreferrer">Tsumego Dragon by Clossius.</a> Use code SK4 for 1 month of premium.
 - <a href="https://goproblems.com/" target="_blank" rel="nofollow noopener noreferrer">GO Problems</a>
-- <a href="https://mygowiki.tiddlyspot.com/" target="_blank" rel="nofollow noopener noreferrer">My Go Wiki</a>
-- <a href="https://blacktoplay.com" target="_blank" rel="nofollow noopener noreferrer">Black to Play</a>
 - <a href="https://tsumegod.soumyak4.in/" target="_blank">TsumeGod</a> - Telegram Tsumego Bot
-- <a href="https://www.19x19.com/engine/index/" target="_blank" rel="nofollow noopener noreferrer">Golaxy</a> - Love the Whole Board Tsumegos in Subject. <a href="https://play.google.com/store/apps/details?id=com.golaxy.mobile&hl=en_IN" target="_blank" rel="nofollow noopener noreferrer">Golaxy Android App</a>
-- <a href="https://boris-volkov.github.io/pass_alive/" target="_blank">Pass-alive shapes</a>
 
 ## Online Communities
 
@@ -89,10 +82,8 @@ image:
 
 - <a href="https://ai-sensei.com/" target="_blank" rel="nofollow noopener noreferrer">AI Sensei</a> – Review your games with AI according to your level
 - <a href="https://github.com/sanderland/katrain/releases/latest" target="_blank" rel="nofollow noopener noreferrer">Katrain</a> – A Software that uses KataGo AI to train you. I love the teaching games feature.
-- <a href="https://321go.org/home/" target="_blank" rel="nofollow noopener noreferrer">321Go</a>
-- <a href="https://play.google.com/store/apps/details?id=cn.ezandroid.aq.preview" target="_blank" rel="nofollow noopener noreferrer">AhQ Go: AI Analysis for Android</a>
-- <a href="https://play.google.com/store/apps/details?id=net.kir.baduk_ai" target="_blank" rel="nofollow noopener noreferrer">Baduk AI Android</a>
-- <a href="https://github.com/SoumyaK4/WeiqiHub/releases/" target="_blank" rel="nofollow noopener noreferrer">SWHub</a> - AI analysis, local play, and SGF review. on Desktops and Mobile.
+- <a href="https://github.com/SoumyaK4/SWHub" target="_blank" rel="nofollow noopener noreferrer">SWHub</a> - AI analysis, local play, and setup camera to play KataGo on a real board, on Desktops and Mobile.
+- <a href="https://kifubara.app/" target="_blank" rel="nofollow noopener noreferrer">Kifubara</a>
 
 ## Video Channels [(See More)](/posts/video-lectures/)
 
@@ -123,7 +114,7 @@ image:
 - <a href="https://www.instagram.com/sho_ishinoshita/" target="_blank" rel="nofollow noopener noreferrer">Sho Ishinoshita</a>
 - <a href="https://www.u-go.net/links/art-photos/" target="_blank" rel="nofollow noopener noreferrer">U-Gen Art/Photos</a>
 
-## Books [(See More)](/posts/books/)
+## Books & Blogs [(See More)](/posts/books/)
 
 - <a href="https://improve.tenuki.net/" target="_blank" rel="nofollow noopener noreferrer">Improve at Go</a>
 - <a href="https://www.gobook.eu/" target="_blank" rel="nofollow noopener noreferrer">Multilingual Go Book Project</a>
@@ -142,7 +133,6 @@ image:
 
 - <a href="https://www.smartgo.com/" target="_blank" rel="nofollow noopener noreferrer">SmartGO One</a>: Apple/iOS/MacOS only. 
 - <a href="https://play.google.com/store/apps/details?id=cn.ezandroid.aq.pro" target="_blank" rel="nofollow noopener noreferrer">AhQ Go Pro: AI Analysis for Android with Photo Recognition & Game Reports</a>
-- <a href="https://play.google.com/store/apps/details?id=cn.ezandroid.aq.go.recorder" target="_blank" rel="nofollow noopener noreferrer">AhQ Go Recorder: Play Against AI on Real Board using Android </a>
 - <a href="https://awesomebaduk.com/" target="_blank" rel="nofollow noopener noreferrer">Awesome Baduk</a>: Online School & Course Platform by Professionals.
 - <a href="https://gomagic.org/" target="_blank" rel="nofollow noopener noreferrer">Go Magic</a>: Online Course Platform(Freemium).
    - You can get 50% discount on GoMagic Membership or Courses with code **COLCATAGC**

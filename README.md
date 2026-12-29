@@ -1,43 +1,47 @@
-# Chirpy Starter
+<div align="center">
 
-[![Gem Version](https://img.shields.io/gem/v/jekyll-theme-chirpy)][gem]&nbsp;
-[![GitHub license](https://img.shields.io/github/license/cotes2020/chirpy-starter.svg?color=blue)][mit]
+# Hey, I'm Soumya 🇮🇳👋
 
-When installing the [**Chirpy**][chirpy] theme through [RubyGems.org][gem], Jekyll can only read files in the folders
-`_data`, `_layouts`, `_includes`, `_sass` and `assets`, as well as a small part of options of the `_config.yml` file
-from the theme's gem. If you have ever installed this theme gem, you can use the command
-`bundle info --path jekyll-theme-chirpy` to locate these files.
+**Student · Teacher · Martial Artist · Developer**  
+*Jack of all trades, master of fun*
 
-The Jekyll team claims that this is to leave the ball in the user’s court, but this also results in users not being
-able to enjoy the out-of-the-box experience when using feature-rich themes.
+[Website](https://soumyak4.in/) · [Projects](https://soumyak4.in/Projects/) · [Contact](https://discord.gg/ptjzTWU9SP)
 
-To fully use all the features of **Chirpy**, you need to copy the other critical files from the theme's gem to your
-Jekyll site. The following is a list of targets:
+---
 
-```shell
-.
-├── _config.yml
-├── _plugins
-├── _tabs
-└── index.html
-```
+### 🌱 What I Do
 
-To save you time, and also in case you lose some files while copying, we extract those files/configurations of the
-latest version of the **Chirpy** theme and the [CD][CD] workflow to here, so that you can start writing in minutes.
+⚫⚪ **[Association of Indian Go Players](https://aigp.org.in/)** — Teaching & community building  
+🥋 **[Body & Brain Dojo](https://soumyak4.in/project/B%26B-Dojo/)** — Martial Arts for Body & Brain
 
-## Usage
+🎉 **[Go Events Online](https://nygf.soumyak4.in/)** — Community event server admin
 
-Check out the [theme's docs](https://github.com/cotes2020/jekyll-theme-chirpy/wiki).
+### 🚀 Featured Projects
 
-## Contributing
+**[SWHub](https://github.com/SoumyaK4/SWHub/releases/latest)** <br> *Go study and play app with offline tsumego, KataGo analysis, and pattern search* <br>
 
-This repository is automatically updated with new releases from the theme repository. If you encounter any issues or want to contribute to its improvement, please visit the [theme repository][chirpy] to provide feedback.
+**[Weiqi Roadmap](https://weiqi.soumyak4.in/)** <br> *Structured Go learning guide* <br>
 
-## License
+**[BadukTube](https://baduktube.soumyak4.in/)** <br> *Find free Go lectures by rank, topic, or board patterns* <br>
 
-This work is published under [MIT][mit] License.
+**[GoBookz](https://gobookz.soumyak4.in/)** <br> *Read Digital Go books offline or write your own Go books* <br>
 
-[gem]: https://rubygems.org/gems/jekyll-theme-chirpy
-[chirpy]: https://github.com/cotes2020/jekyll-theme-chirpy/
-[CD]: https://en.wikipedia.org/wiki/Continuous_deployment
-[mit]: https://github.com/cotes2020/chirpy-starter/blob/master/LICENSE
+**[Free Cloud KataGo](https://github.com/SoumyaK4/SWHub/tree/SWHub/Docs/Free%20Cloud%20Katago)** <br> *Colab and Modal guides for analysis and training contribution*
+
+### 🧩 More Projects
+
+**Go tools**  
+[Weiqi Tracker](https://wq-tracker.soumyak4.in/) · [Baduk Clock](https://gotimer.soumyak4.in/) · [TsumeGod](https://tsumegod.soumyak4.in/) <br>
+[SGF to Music Video](https://sgf2mv.soumyak4.in/) · [SGF Postcards](https://sgf2mv.soumyak4.in/SGF-Postcards.html) <br>
+[GoRengo](https://soumyak4.in/project/Lets-Go/#gorengo) · [GoTwitch](https://soumyak4.in/project/Lets-Go/#gotwitch) · [BLABE (private access enquiries)](https://discord.gg/ptjzTWU9SP)
+
+**Customisation & scripts**  
+[KaTrain Theme](https://github.com/SoumyaK4/Katrain-Theme-SoumyaK4) · [OGS Script](https://github.com/SoumyaK4/OGS-Tampermonkey) · [Sensei's Library Script](https://gist.github.com/SoumyaK4/527634f02694d3de9e73123f9c611726)
+
+**Other**  
+[LangFlash](https://lang.soumyak4.in/) · [RhymeTime](https://rhymetime.soumyak4.in/) 
+
+---
+
+[Academics](https://soumyak4.in/Academics/) · [Experiences](https://soumyak4.in/Experiences/) · [Buy Me a Coffee ☕](https://buymeacoffee.com/soumyak4)
+</div>
